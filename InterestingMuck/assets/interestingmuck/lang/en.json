@@ -1,0 +1,8 @@
+{
+  "interestingmuck:ore-muck-pile-format": "{0} {1} in {2} muck pile ({3})",
+  "interestingmuck:muck-pile-format": "{0} ({1})",
+
+  "interestingmuck:muck-process-raw": "Raw",
+  "interestingmuck:muck-process-coarse": "Coarse",
+  "interestingmuck:muck-process-fine": "Fine"
+}

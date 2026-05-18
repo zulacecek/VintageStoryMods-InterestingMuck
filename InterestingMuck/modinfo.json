@@ -1,0 +1,15 @@
+{
+  "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+  "type": "Code",
+  "modid": "interestingmuck",
+  "name": "InterestingMuck",
+  "authors": [
+    "zulacecek"
+  ],
+  "description": "Adds missing localisation for muck for Interesting mining and extraction",
+  "version": "1.0.0",
+  "dependencies": {
+    "game": "1.21.0",
+    "interestingme": "*"
+  }
+}
